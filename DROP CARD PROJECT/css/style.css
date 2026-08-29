@@ -1,0 +1,159 @@
+#header {
+    width: 100%;
+    background-color: antiquewhite;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    background-color: gray;
+}
+
+#logo {
+    background-color: antiquewhite;
+    width: 15%;
+    padding: 1%;
+    display: flex;
+    flex-direction: row;
+    font-size: 30px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+
+#navcon1 {
+    width: 40%;
+    background-color: antiquewhite;
+    display: flex;
+    margin: 1%;
+    padding: 1%;
+    list-style-type: none;
+    margin-left: 13%;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+
+#navcon2 {
+    width: 23%;
+    background-color: antiquewhite;
+    display: flex;
+    margin-left: 20%;
+    margin: 1%;
+    padding: 1%;
+    list-style-type: none;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+
+#navcon1 li {
+    width: 20%;
+    background-color: antiquewhite;
+    margin: 1%;
+}
+
+#navcon2 li {
+    width: 50%;
+    background-color: antiquewhite;
+    margin: 1%;
+}
+
+#sec2 {
+    width: auto;
+    background-color: green;
+}
+
+#art2 {
+    width: auto;
+    margin: 1%;
+    background-color: grey;
+    display: flex;
+}
+
+.flexbox2 {
+    width: 50%;
+    background-color: aliceblue;
+    margin: 1%;  
+    padding: 2%;
+}
+
+.mybutton {
+    height: 4%;
+}
+
+.list {
+    display: flex;
+    list-style-type: none;
+    margin: 1%;
+    justify-content: space-between;
+}
+
+
+#sec3 {
+    width: auto;
+    background-color: green;
+}
+
+#art3 {
+    width: auto;
+    margin: 1%;
+    background-color: grey;
+    display: flex;
+}
+
+#flexbox3 {
+    width: 30%;
+    background-color: antiquewhite;
+    margin: 1%;
+    padding: 2%;
+}
+
+#dropdownbox {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background-color: black;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    z-index: +5;
+}
+
+#navconmobile {
+    width: 50%;
+    padding: 2%;
+    background-color: bisque;
+}
+
+#navconmobile li {
+    width: 100%;
+    margin: 1%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+}
+
+#navconmobile li a {
+    font-size: 30px;
+    color: black;
+}
+
+#exiticon {
+    width: 12%;
+    height: 70px;
+    background-color: orange;
+    color: chartreuse;
+    position: absolute;
+    top: 20%;
+    left: 46%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    font-weight: 700px;
+    font-size: 50px;
+    border-radius: 5px;
+}
